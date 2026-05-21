@@ -1,0 +1,22 @@
+# Temporary build directories
+temp_extracted_asar/
+__pycache__/
+
+# Large fetched/extracted assets (do not push to git)
+main.js
+fetched_index.html
+extracted_ui_strings.txt
+
+# Backup files
+*.bak
+*.tmpbak
+*.bak.*
+translate.py.tmpbak
+
+# Auxiliary development/debug scripts
+check_translations.py
+dump_ui_candidates.py
+
+# Local env / OS files
+.DS_Store
+Thumbs.db
